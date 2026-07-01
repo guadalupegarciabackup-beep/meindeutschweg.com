@@ -1,1 +1,1 @@
-# meindeutschweg.com
+# meindeutschweg.github.io
